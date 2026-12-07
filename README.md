@@ -215,6 +215,8 @@ Full Stack Developer | AI Enthusiast
 [![GitHub](https://img.shields.io/badge/GitHub-FabioArieiraBaia-181717?style=for-the-badge&logo=github)](https://github.com/FabioArieiraBaia)
 [![Discord](https://img.shields.io/badge/Discord-fabioarieira8850-5865F2?style=for-the-badge&logo=discord)](https://discord.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/fabioarieira)
+[![YouTube](https://img.shields.io/badge/YouTube-Ganhar_Dinheiro_com_IA-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@GanharDinheirocomIA-t3n)
+🎥 Aprenda a ganhar dinheiro com IA no meu canal [Ganhar Dinheiro com IA](https://www.youtube.com/@GanharDinheirocomIA-t3n).
 
 </div>
 
